@@ -24,7 +24,7 @@ A sign-in guard that slows and then stops password guessing: short waits after w
 1. Install Python 3.10 or newer.
 2. Nothing to install: Python 3.10 or newer is enough.
 3. Test it against a brute-force loop: `python attack.py`, and against password spraying: `python attack.py --spray`.
-4. Replay a made-up day of sign-ins: `python login.py --replay data/login-events.csv`, then summarise its log: `python audit.py audit-replay.jsonl' --out audit-summary.txt.
+4. Replay a made-up day of sign-ins: `python login.py --replay data/login-events.csv`, then summarise its log: python audit.py audit-replay.jsonl --out audit-summary.txt
 5. Sign in by hand with the practice account in data/practice-login.txt: `python login.py --lockout-minutes 1`.
 6. Run the checks: `python check.py`.
 
