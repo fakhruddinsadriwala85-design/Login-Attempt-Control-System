@@ -1,0 +1,26 @@
+{"time": "2026-12-15T16:36:07Z", "event": "failure", "user": "tera.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:36:36Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:36:43Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 2}
+{"time": "2026-12-15T16:36:50Z", "event": "failure", "user": "like", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:36:54Z", "event": "failure", "user": "loa", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:37:41Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:37:51Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 2}
+{"time": "2026-12-15T16:38:02Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 3}
+{"time": "2026-12-15T16:38:12Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 4}
+{"time": "2026-12-15T16:38:19Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 5}
+{"time": "2026-12-15T16:38:19Z", "event": "lockout", "user": "tara.menon", "ip": "127.0.0.1", "until": "2026-12-15T16:39:19Z"}
+{"time": "2026-12-15T16:40:52Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:41:14Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:41:22Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 2}
+{"time": "2026-12-15T16:41:30Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 3}
+{"time": "2026-12-15T16:41:37Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 4}
+{"time": "2026-12-15T16:41:43Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 5}
+{"time": "2026-12-15T16:41:43Z", "event": "lockout", "user": "tara.menon", "ip": "127.0.0.1", "until": "2026-12-15T16:42:43Z"}
+{"time": "2026-12-15T16:41:57Z", "event": "refused", "user": "tara.menon", "ip": "127.0.0.1", "seconds_left": 47, "reason": "account locked"}
+{"time": "2026-12-15T16:45:06Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-15T16:45:12Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 2}
+{"time": "2026-12-15T16:45:18Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 3}
+{"time": "2026-12-15T16:45:24Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 4}
+{"time": "2026-12-15T16:45:31Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 5}
+{"time": "2026-12-15T16:45:31Z", "event": "lockout", "user": "tara.menon", "ip": "127.0.0.1", "until": "2026-12-15T16:46:31Z"}
+{"time": "2026-12-15T16:45:46Z", "event": "refused", "user": "tara.menon", "ip": "127.0.0.1", "seconds_left": 46, "reason": "account locked"}

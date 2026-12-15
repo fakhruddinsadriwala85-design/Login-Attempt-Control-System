@@ -1,0 +1,16 @@
+Audit summary of audit-replay.jsonl
+  361 events, from 2026-11-18T03:42:00Z to 2026-11-18T15:50:04Z
+
+  Wrong passwords       49
+  Lockouts               4   on 4 accounts
+  Address blocks         1
+  Tries refused        283   account locked 250, address blocked 30, too soon 3
+
+Accounts locked out
+  admin             1 lockout     wrong passwords from 6 addresses
+  kavya.nair        1 lockout     wrong passwords from 2 addresses
+  meera.iyer        1 lockout     wrong passwords from 2 addresses
+  rohan.das         1 lockout     wrong passwords from 2 addresses
+
+Addresses blocked
+  203.0.113.23      1 block       wrong passwords on 20 accounts

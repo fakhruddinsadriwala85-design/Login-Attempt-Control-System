@@ -1,0 +1,106 @@
+{
+  "about": "Made-up practice accounts for a Workora task kit. Hashes only: PBKDF2-HMAC-SHA256.",
+  "rounds": 10000,
+  "accounts": {
+    "admin": {
+      "salt": "3aeff85e5f8de61ba9907f0d44ea07ba",
+      "hash": "7fbf20c8b0a042fd730c439109ee9d45e79fffae9f64d57613a24110929091f0"
+    },
+    "asha.kulkarni": {
+      "salt": "d7cd64d57a1d4d2b6c914c6ac4aafe7f",
+      "hash": "809927bbb81a6c38ea79b45a7991f406f335aeae739909262707fe9a48290d18"
+    },
+    "dev.patil": {
+      "salt": "7ed2c122ce29ee7c270a2b60398fc820",
+      "hash": "6b909202ea45a3a4b4824fe3518fdb8424da8ac1e15526e89702a94d725b715a"
+    },
+    "meera.iyer": {
+      "salt": "15a4e3186b0449e2e949275ded96dc3e",
+      "hash": "5c8d3547f7927dd50f03bb9d8dc87765a3f587b301119cc481e8d7c6dfcc7b27"
+    },
+    "rohan.das": {
+      "salt": "1194bedf2edfda727bcfd9c8bcde8be8",
+      "hash": "a4a3f3db1a72d42a1fa1e6b27d65e65347c98334e6567196daf44470dca6063c"
+    },
+    "kavya.nair": {
+      "salt": "9b1c636e8d61c66c211686ebc0aadb97",
+      "hash": "b8fc00d784aff901c8bc175ecab59ac748f9b1b244f14f55e2ad801c8af8c069"
+    },
+    "tara.menon": {
+      "salt": "4d73d7adedb8d6596c514dc7decde8ff",
+      "hash": "83b0cb71c2b4b683ccf7639439694115378ce36f50109c9074718e3b4df9b3d8"
+    },
+    "arjun.rao": {
+      "salt": "a5a343930f7edf8f165f81bbf8c66366",
+      "hash": "c6a87ff0718b45f0611a0eead79133567ea32470fb9f0d655b5304cfa8964813"
+    },
+    "isha.verma": {
+      "salt": "d1c4fd5022db0737bb860e7ebcf4915c",
+      "hash": "7f490af239b7304e92b409a536668bc5c975aaab3fbcbaa31d5d938a4058a9af"
+    },
+    "kabir.shah": {
+      "salt": "adf7f15a328424296305b4d285ce7be9",
+      "hash": "d0e41682e20d37a3a30abe273043fdc8fe2f3d6df071ec4dc05eac6c486eb0e3"
+    },
+    "neel.joshi": {
+      "salt": "f5340e091ff04b81b6bbbb726335111b",
+      "hash": "4b5bfae8b4d35f824826565434ade147124827c1985166456f720a622b4526d7"
+    },
+    "riya.sethi": {
+      "salt": "6bd62bfcd847e4b28d783e25845ce02a",
+      "hash": "e94da36383ab20d896439ab91651dd043debf6d87c1a18c2ca4460f08cdad45c"
+    },
+    "sana.khan": {
+      "salt": "d78751e699c980f49b7a84bccef0fb8e",
+      "hash": "537f60c9991e5cac2accbfe8f788221ddaf90ad3380befeb1c70576a485ea93f"
+    },
+    "varun.gill": {
+      "salt": "290360aac3ab1697757ba4260d3d8270",
+      "hash": "557b7d97d0ce84a1021cf9a541504c9a67855863c7c0f5fe911da3b1fa0ca8ec"
+    },
+    "zoya.ali": {
+      "salt": "1e5f9228c7c70d84fefe6f974b97f093",
+      "hash": "fef17034f38a9a0cf72340e4f23f25885562b5113ca7269be8d87df9660f346e"
+    },
+    "om.pillai": {
+      "salt": "c8c69299b66eb746132595384399584c",
+      "hash": "db90c549fd82607d585343a54bc69770526a56b0b25c867b8654a8019ee5c7d6"
+    },
+    "pooja.naidu": {
+      "salt": "2b4b9851578360d1503072f4dfab972e",
+      "hash": "cd14f39233b09ea9e3e1c03415bf292d70692fde7e55b2cc408f5e9d1d07c584"
+    },
+    "kiran.bose": {
+      "salt": "a3b55716e2b87cb32fffcd73ebb9048b",
+      "hash": "db6028fbc2c0a8c942c8969b8c30ff636e6bb4b3e09a9d390ad7c6dbc4246c68"
+    },
+    "manav.dutta": {
+      "salt": "fd752f2fca99828942b26e5a1b7d976a",
+      "hash": "42060ec7f08e21c717e9ec57655ff2358fc5581f406d0449fa32169d8020d9c0"
+    },
+    "nisha.reddy": {
+      "salt": "345f229137bb787623ed3c785749d80c",
+      "hash": "7b6ab335fa6f1898c14b6ee6d7e37df56a87129a4b642e13a994ed029b299845"
+    },
+    "yash.chopra": {
+      "salt": "1d8a410a07b13bd3d42cfa617399cdb6",
+      "hash": "998bade02521748713804bad776fb0cc925a91f283ade1c70ffd1bb2c5043e41"
+    },
+    "diya.banerjee": {
+      "salt": "0f26c8670f5fac519dd8c25b7920933a",
+      "hash": "811ee66ab76fb40a0dbd935fbf212be1f4caabe79c008f3424ee023b8c313903"
+    },
+    "ira.fernandes": {
+      "salt": "5e8d548705ff94c5e7df5d1ce12c4b84",
+      "hash": "b66b6f4c0ab039090b67f794a90cacdd0d39333f50c4faf12fa2f89f39d4d2df"
+    },
+    "vihaan.sinha": {
+      "salt": "b133ece0cd67b210601e8020b9c34044",
+      "hash": "4a52251e3bd820e954ac60fe5cc06632fd00bbd7da47f16a3f74463378b4be98"
+    },
+    "ananya.ghosh": {
+      "salt": "ff4ff2f6cf864bf229239342099e3bca",
+      "hash": "edaf0ee929fcaef5ab32b0eb0e251cce6e1c50f5a87d0c88458a25b1c4ec126e"
+    }
+  }
+}

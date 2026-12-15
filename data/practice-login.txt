@@ -1,0 +1,3 @@
+A practice account for "python login.py" (made up, for this kit only)
+user name: tara.menon
+password: indigo-maple-willow10
