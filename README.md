@@ -40,3 +40,17 @@ audit-brute-force.jsonl, audit-spray.jsonl and audit-replay.jsonl are the audit 
 ## What this project taught me
 
 I learned about login security, failed login tracking, account lockouts and IP blocking. I also learned how to create audit logs and test security features using Python.
+
+## Security Rules
+
+| Rule | Action |
+|---|---|
+| 2nd consecutive failure | Wait 1 second |
+| 3rd consecutive failure | Wait 2 seconds |
+| 4th consecutive failure | Wait 4 seconds |
+| 5th consecutive failure | 15-minute account lockout |
+| 20 failures from one address within 15 minutes | 15-minute IP block |
+
+## Limitations
+
+Login Guard cannot prevent someone from signing in with a stolen or already-known password.
